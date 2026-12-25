@@ -1,4 +1,4 @@
-# Pollution Detection using GIS + Satellite Imagery
+# Pollution Detection using GIS + Satellite Imagery.
 
 A comprehensive system for monitoring air and water pollution using Sentinel-5P, MODIS, and GIS data to predict pollution levels and forecast risk zones.
 
